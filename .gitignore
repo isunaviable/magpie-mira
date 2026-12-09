@@ -15,3 +15,6 @@ tools/__pycache__/
 mira-requests.log
 mira-endpoint.json
 mira-creds.json
+
+_local/
+
