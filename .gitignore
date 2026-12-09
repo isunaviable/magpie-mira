@@ -1,0 +1,17 @@
+# Nothing here is a build product: the plugin is plain ESM.
+node_modules/
+*.tgz
+
+# Reverse-engineering drafts stay on the machine that produced them.
+tools/_archive/
+tools/__pycache__/
+*.pyc
+
+# Local state and captured traffic never belong in the repo.
+.sandbox/
+*.log
+*.bak
+*.bak-*
+mira-requests.log
+mira-endpoint.json
+mira-creds.json
