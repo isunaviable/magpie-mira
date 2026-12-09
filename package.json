@@ -1,14 +1,17 @@
 {
   "name": "@magpie-community/opencode-mira-auth",
   "version": "0.1.0",
-  "description": "Mira (MIRASIM) accounts as magpie and OpenCode models: signed device sessions, the relay's live model catalog and its credit quota.",
+  "description": "Mira (mira.pro) subscriptions in OpenCode and magpie",
   "type": "module",
-  "main": "./index.mjs",
+  "main": "./opencode.mjs",
   "exports": {
-    ".": "./index.mjs"
+    ".": "./opencode2.mjs",
+    "./server": "./index.mjs"
   },
   "files": [
     "index.mjs",
+    "opencode.mjs",
+    "opencode2.mjs",
     "provider.mjs",
     "egress.mjs",
     "crypto.mjs",
@@ -24,23 +27,16 @@
     "README.md",
     "LICENSE"
   ],
-  "keywords": [
-    "magpie",
-    "magpie-plugin",
-    "opencode",
-    "opencode-plugin",
-    "mira",
-    "mirasim",
-    "provider",
-    "anthropic"
-  ],
+  "keywords": ["opencode", "opencode-plugin", "magpie", "mira", "mirasim"],
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/isunaviable/magpie-mira.git"
+  },
   "magpie": {
     "icon": "https://mira.pro/favicon.ico",
     "maxConcurrency": 4,
     "maxAccounts": 8
   },
-  "engines": {
-    "node": ">=20"
-  }
+  "engines": { "node": ">=20" }
 }
